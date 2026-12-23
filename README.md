@@ -1,6 +1,6 @@
 # Zigzag – 2D Arcade Game (Godot 4)
 
-![Gameplay](asset/gameplay.gif)
+![Gameplay](asset/game.gif)
 
 A 2D arcade game where the player dodges enemies ("creeps") that come from every edge of the screen. The longer you survive, the higher your score.
 
