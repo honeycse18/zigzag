@@ -4,7 +4,7 @@
 
 A 2D arcade game where the player dodges enemies ("creeps") that come from every edge of the screen. The longer you survive, the higher your score.
 
-I built this game to learn the Godot engine, starting from the official Godot tutorial *"Your First 2D Game"*. Along the way I made my own adjustments to sizes, hitboxes and the scene setup, and I documented what I learned about the maths and the engine behind the game.
+I built this game to learn the Godot engine. Along the way I made my own adjustments to sizes, hitboxes and the scene setup, and I documented what I learned about the maths and the engine behind the game.
 
 **Engine:** Godot 4.8 · **Language:** GDScript · **Platform:** Desktop (Linux, Windows, macOS)
 
